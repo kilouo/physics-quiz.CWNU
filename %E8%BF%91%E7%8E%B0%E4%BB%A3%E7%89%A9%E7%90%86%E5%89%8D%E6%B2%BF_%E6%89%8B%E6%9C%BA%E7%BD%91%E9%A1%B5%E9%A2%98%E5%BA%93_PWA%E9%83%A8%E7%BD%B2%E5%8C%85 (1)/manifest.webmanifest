@@ -1,0 +1,19 @@
+{
+  "name": "近现代物理前沿交互式复习题库",
+  "short_name": "材料物理题库",
+  "lang": "zh-CN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#111c35",
+  "description": "40道选择题与40道判断题，支持错题重练和离线使用。",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
